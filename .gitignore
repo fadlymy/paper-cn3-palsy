@@ -3,3 +3,4 @@ main.*
 !references.bib
 *.docx
 *.txt
+/ref
