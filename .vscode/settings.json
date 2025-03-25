@@ -1,0 +1,40 @@
+{
+    "latex-workshop.latex.tools": [
+
+        {
+            "name": "latexmk",
+            "command": "latexmk",
+            "args": [
+                "-f",
+                "-synctex=1",
+                "-interaction=nonstopmode",
+                "-file-line-error",
+                "-pdfxe",
+                "-outdir=%OUTDIR%",
+                "-lualatex",
+                "%DOC%"
+            ],
+            "env": {}
+        },
+        {
+            "name": "bibtex",
+            "command": "bibtex",
+            "args": [
+                "%DOCFILE%"
+            ],
+            "env": {}
+        }
+    ],
+    "latex-workshop.latex.recipes": [
+
+        {
+            "name": "build casereport",
+            "tools": [
+                "latexmk",
+                "bibtex",
+                "latexmk",
+                "latexmk",
+            ]
+        }
+    ]
+}
